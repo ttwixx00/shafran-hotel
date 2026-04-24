@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Отель Шафран: уютные номера, спокойная атмосфера, парковка, Wi-Fi, трансфер, ресторан и spa-зона.">
+    <title>Отель Шафран</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="topbar" aria-label="Главная навигация">
+        <a class="logo" href="#home" aria-label="Отель Шафран">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-name">Шафран</span>
+          <span class="logo-caption">отель</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel">
+          <a href="#about">О нас</a>
+          <a href="#rooms">Номера</a>
+          <a href="#services">Услуги</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+
+        <a class="btn btn-small btn-outline-light nav-cta" href="#booking">Забронировать</a>
+      </nav>
+
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/images/room-standard.png" alt="">
+      </div>
+
+      <div class="hero-content container reveal">
+        <p class="eyebrow">Отель «Шафран»</p>
+        <h1>Уют, комфорт<br>и гостеприимство</h1>
+        <p class="hero-text">Отель «Шафран» — ваша идеальная остановка в сердце города, где о спокойствии гостей заботятся в каждой детали.</p>
+        <a class="btn btn-primary" href="#booking">Забронировать номер</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="booking-wrap" id="booking" aria-label="Бронирование">
+        <div class="container">
+          <form class="booking-card reveal" action="#" method="get">
+            <label class="booking-field">
+              <span>Заезд</span>
+              <input id="arrival" name="arrival" type="date">
+            </label>
+            <label class="booking-field">
+              <span>Выезд</span>
+              <input id="departure" name="departure" type="date">
+            </label>
+            <label class="booking-field">
+              <span>Гости</span>
+              <select name="guests">
+                <option>2 гостя</option>
+                <option>1 гость</option>
+                <option>3 гостя</option>
+                <option>4 гостя</option>
+              </select>
+            </label>
+            <button class="btn btn-dark booking-submit" type="submit">Найти номер</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow dark">Отель Шафран</p>
+            <h2>Место, где хочется возвращаться</h2>
+            <p>Мы создаем пространство, где каждая деталь настроена на ваш комфорт. Стильные интерьеры, внимательный сервис и домашняя атмосфера делают отдых легким и запоминающимся.</p>
+            <a class="btn btn-outline" href="#contacts">Подробнее о нас</a>
+          </div>
+
+          <figure class="about-photo reveal">
+            <img src="assets/images/reception.png" alt="Ресепшен отеля Шафран">
+          </figure>
+        </div>
+      </section>
+
+      <section class="rooms section section-dark" id="rooms">
+        <div class="container">
+          <p class="eyebrow center">Наши номера</p>
+          <h2 class="section-title">Выберите свой идеальный номер</h2>
+
+          <div class="rooms-grid">
+            <article class="room-card reveal">
+              <img src="assets/images/room-standard.png" alt="Номер Стандарт">
+              <div class="room-body">
+                <div>
+                  <h3>Стандарт</h3>
+                  <p>от 3 500 ₽ / ночь</p>
+                </div>
+                <a class="btn btn-outline room-btn" href="#booking">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="room-card reveal">
+              <img src="assets/images/room-junior.png" alt="Номер Полулюкс">
+              <div class="room-body">
+                <div>
+                  <h3>Полулюкс</h3>
+                  <p>от 5 500 ₽ / ночь</p>
+                </div>
+                <a class="btn btn-outline room-btn" href="#booking">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="room-card reveal">
+              <img src="assets/images/hall.png" alt="Номер Люкс">
+              <div class="room-body">
+                <div>
+                  <h3>Люкс</h3>
+                  <p>от 7 500 ₽ / ночь</p>
+                </div>
+                <a class="btn btn-outline room-btn" href="#booking">Подробнее</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="all-rooms reveal">
+            <a class="btn btn-outline-light" href="#booking">Все номера</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <p class="eyebrow dark center">Наши услуги</p>
+          <h2 class="section-title light-title">Для вашего комфорта</h2>
+
+          <div class="services-grid reveal">
+            <div class="service-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><path d="M12 20h.01"></path></svg>
+              <span>Бесплатный Wi-Fi</span>
+            </div>
+            <div class="service-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg>
+              <span>Парковка</span>
+            </div>
+            <div class="service-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17h4V5H2v12h3"></path><path d="M14 17h1"></path><path d="M19 17h3v-6l-3-4h-5v10h1"></path><circle cx="7.5" cy="17.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+              <span>Трансфер</span>
+            </div>
+            <div class="service-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18"></path><path d="M8 3v18"></path><path d="M4 9h4"></path><path d="M12 3a4 4 0 0 1 4 4v14"></path><path d="M20 3v18"></path></svg>
+              <span>Ресторан</span>
+            </div>
+            <div class="service-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10a8 8 0 1 0-16 0c0 6 8 10 8 10Z"></path><path d="M12 8v8"></path><path d="M8 12h8"></path></svg>
+              <span>Spa-зона</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <p class="eyebrow dark center">Галерея отеля</p>
+          <h2 class="section-title light-title">Атмосфера, уют и гармония</h2>
+
+          <div class="gallery-row reveal" aria-label="Фотографии отеля">
+            <button class="gallery-item" type="button" data-full="assets/images/reception.png" aria-label="Открыть фотографию ресепшена">
+              <img src="assets/images/reception.png" alt="Ресепшен отеля">
+            </button>
+            <button class="gallery-item" type="button" data-full="assets/images/room-standard.png" aria-label="Открыть фотографию номера">
+              <img src="assets/images/room-standard.png" alt="Номер отеля">
+            </button>
+            <button class="gallery-item" type="button" data-full="assets/images/restaurant.png" aria-label="Открыть фотографию ресторана">
+              <img src="assets/images/restaurant.png" alt="Ресторанная зона">
+            </button>
+            <button class="gallery-item" type="button" data-full="assets/images/hall.png" aria-label="Открыть фотографию холла">
+              <img src="assets/images/hall.png" alt="Холл отеля">
+            </button>
+            <button class="gallery-item" type="button" data-full="assets/images/room-junior.png" aria-label="Открыть фотографию полулюкса">
+              <img src="assets/images/room-junior.png" alt="Гостиная номера">
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="cta-bg" aria-hidden="true">
+          <img src="assets/images/room-standard.png" alt="">
+        </div>
+        <div class="container cta-content reveal">
+          <h2>Готовы к идеальному отдыху?</h2>
+          <p>Забронируйте номер прямо сейчас и получите лучшие условия проживания.</p>
+          <a class="btn btn-primary" href="#booking">Забронировать</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="#home" aria-label="Отель Шафран">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-name">Шафран</span>
+            <span class="logo-caption">отель</span>
+          </a>
+          <p>Отель «Шафран» — уют, комфорт и забота о каждом госте.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Навигация</h3>
+          <a href="#about">О нас</a>
+          <a href="#rooms">Номера</a>
+          <a href="#services">Услуги</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Контакты</h3>
+          <a href="tel:+74812635457">+7 (4812) 63-54-57</a>
+          <a href="mailto:info@shafran-hotel.ru">info@shafran-hotel.ru</a>
+          <span>г. Смоленск, ул. Смоленская, 15</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Мы в соцсетях</h3>
+          <div class="socials">
+            <a href="#" aria-label="ВКонтакте">vk</a>
+            <a href="#" aria-label="Telegram">tg</a>
+            <a href="#" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© 2026 Отель Шафран. Все права защищены.</span>
+        <a href="#home">Политика конфиденциальности</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Закрыть">×</button>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
